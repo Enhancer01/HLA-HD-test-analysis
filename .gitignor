@@ -1,0 +1,6 @@
+*.fastq
+*.fq
+*.gz
+*.bam
+*.sam
+*.log

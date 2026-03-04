@@ -1,0 +1,16 @@
+# Raw sequencing files
+*.fastq
+*.fq
+*.fastq.gz
+*.fq.gz
+
+# Logs
+*.log
+
+# Large analysis folders
+hla_hd_test_ref/
+hlahd_test_ref_6/
+sample_ref/
+
+# Optional temp files
+*.tmp
